@@ -30,19 +30,28 @@
 
 | Release | Package | Current Tag | APK Asset | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| **Moskey Agents** | `moskey.agents` | [`v2026.12.15`](https://github.com/naveenpoddar/Moskey-Agents-Official-Plugins/releases/tag/moskey-agents-v2026.12.15) | `moskey-agents-v2026.12.15-universal.apk` | Self-contained universal host APK bundling the Debian ARM64 `:rootfs_pack` (`rootfs.tgz`) environment, PRoot, OpenCode, Keystore vault, and MCP servers. |
-| **Phone Control Plugin** | `moskey.agents.virtualinput` | [`v1.0.1`](https://github.com/naveenpoddar/Moskey-Agents-Official-Plugins/releases/tag/virtual-input-plugin-v1.0.1) | `virtual-input-plugin-release.apk` | Optional on-device UI inspection, tap/swipe/scroll, WebView touch routing, and virtual keyboard input powered by Android Accessibility. |
+| **Moskey Agents** | `moskey.agents` | [`v2026.12.15.2`](https://github.com/naveenpoddar/Moskey-Agents-Official-Plugins/releases/tag/moskey-agents-v2026.12.15.2) | `moskey-agents-v2026.12.15.2-universal.apk` | Self-contained universal host APK bundling the on-device ARM64 runtime environment (`rootfs.tgz`), Keystore credential vault, MCP servers, companion pet overlay, and AIDL plugin host. |
+| **Chess Brain** | `moskey.agents.chessbrain` | [`v1.0.1`](https://github.com/naveenpoddar/Moskey-Agents-Official-Plugins/releases/tag/chess-brain-plugin-v1.0.1) | `chess-brain-plugin-v1.0.1-release.apk` | On-device **Stockfish 19 (NNUE)** chess engine plugin (`arm64-v8a`) for in-chat/voice play, multi-PV coaching, 2D board rendering, and Phone Control auto-play. |
+| **Phone Control Plugin** | `moskey.agents.virtualinput` | [`v1.0.2`](https://github.com/naveenpoddar/Moskey-Agents-Official-Plugins/releases/tag/virtual-input-plugin-v1.0.2) | `virtual-input-plugin-v1.0.2-release.apk` | Optional on-device UI inspection, verified click delivery with coordinate fallback, WebView direct tapping, overlay isolation, corner-clamped gestures, and virtual keyboard input powered by Android Accessibility. |
 
 > [!NOTE]
 > - The **Integrations** tab in Moskey Agents appears automatically once a compatible plugin is installed.
 > - Older builds marked `[DEPRECATED / UNAVAILABLE]` on the [**Releases**](https://github.com/naveenpoddar/Moskey-Agents-Official-Plugins/releases) page are superseded — always download the latest tag for each package.
 
+### Latest APK Checksums
+
+| APK Asset | Size (bytes) | SHA-256 |
+| :--- | ---: | :--- |
+| `moskey-agents-v2026.12.15.2-universal.apk` | `298581964` | `334A185622472C6EFA56BCA5FE0CBB0D4373F53C8B9AA03861020B56F381C565` |
+| `chess-brain-plugin-v1.0.1-release.apk` | `100462917` | `7CF780FF41474BB884FE2FD2E7D71E726A8BE519302000CE5CCDA388D7B5915` |
+| `virtual-input-plugin-v1.0.2-release.apk` | `555914` | `C9D58EF2F4D79FF83F3BE5D893EEBC01B8C91D5C739CE561172EBB7DFFC34A67` |
+
 ---
 
 ## How to Install 📲
 
-1. Install **Moskey Agents** via [**Google Play**](https://play.google.com/store/apps/details?id=moskey.agents) or download `moskey-agents-v<version>-universal.apk` from [**Releases**](https://github.com/naveenpoddar/Moskey-Agents-Official-Plugins/releases).
-2. Download the latest signed `.apk` for any plugin you want (such as `virtual-input-plugin-release.apk`).
+1. Install **Moskey Agents** via [**Google Play**](https://play.google.com/store/apps/details?id=moskey.agents) or download `moskey-agents-v2026.12.15.2-universal.apk` from [**Releases**](https://github.com/naveenpoddar/Moskey-Agents-Official-Plugins/releases).
+2. Download the latest signed `.apk` for any plugin you want (such as `chess-brain-plugin-v1.0.1-release.apk` or `virtual-input-plugin-v1.0.2-release.apk`).
 3. Open each downloaded `.apk` on your Android device and approve installation.
    - *Android 13+ note:* If a plugin uses Accessibility and Android shows **Restricted setting**, open **Settings → Apps → [Plugin Name] → ⋮ → Allow restricted settings**, then enable it.
 4. Return to **Moskey Agents → Skills & MCP → Integrations** to configure and enable installed plugins.
